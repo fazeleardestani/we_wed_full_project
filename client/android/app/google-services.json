@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "2734661236",
+    "firebase_url": "https://wewed-dc578-default-rtdb.firebaseio.com",
+    "project_id": "wewed-dc578",
+    "storage_bucket": "wewed-dc578.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2734661236:android:3effcde96163523726bb21",
+        "android_client_info": {
+          "package_name": "com.example.we_wed"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2734661236-sde83o1om60ps33illp29qel27k2u7k4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.we_wed",
+            "certificate_hash": "aa5be52ebd50609cdde9f41d94c4bfc46a336365"
+          }
+        },
+        {
+          "client_id": "2734661236-s5kaitl3ffl0rnft7jeocqtevu7eai50.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwpXJLUKtOGCvnq8QId7aB5TEsL1xdPkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2734661236-s5kaitl3ffl0rnft7jeocqtevu7eai50.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "2734661236-3fpcl0uon3nsti8q7vsvef0mgre5sogs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weWed.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,46 @@
+# --- General (عمومی سیستم) ---
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# --- Client (Flutter) ---
+client/build/
+client/.dart_tool/
+client/.pub-cache/
+client/ios/Pods/
+client/ios/.symlinks/
+client/ios/Flutter/Flutter.framework
+client/ios/Flutter/App.framework
+client/ios/Flutter/Generated.xcconfig
+client/android/.gradle
+client/android/local.properties
+
+# --- API (Laravel Backend) ---
+# 1. Dependencies (خیلی مهم - حذف کتابخانه‌های سنگین)
+api/vendor/
+api/node_modules/
+
+# 2. Environment & Security (حیاتی - حذف فایل‌های حاوی رمز)
+api/.env
+api/.env.backup
+api/.env.production
+
+# 3. Storage & Generated Files (فایل‌های موقت و کش)
+api/public/hot
+api/public/storage
+api/storage/*.key
+api/storage/logs/*.log
+api/storage/framework/cache/*
+api/storage/framework/sessions/*
+api/storage/framework/views/*
+api/storage/framework/testing/*
+api/.phpunit.result.cache
+
+# 4. Logs
+api/npm-debug.log
+api/yarn-error.log
+
+# --- Docs ---
+docs/*.tmp
+docs/~$*

@@ -1,0 +1,79 @@
+name: we_wed
+description: Wedding ToDoList
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  flutter_svg: ^2.0.9
+  firebase_core: ^2.20.0
+  flutter_spinkit: ^5.2.0
+  firebase_auth: ^4.12.0
+  cloud_firestore: ^4.13.1
+  firebase_storage: ^11.4.0
+  linear_progress_bar: ^1.1.0
+  persian_datetime_picker: ^2.6.0
+  provider: ^6.1.1
+  dio: ^4.0.0
+  dropdown_search: ^5.0.6
+  google_sign_in: ^5.1.0
+  http: ^1.1.2
+  percent_indicator: ^4.2.3
+  url_launcher: ^6.2.2
+  firebase_messaging: ^14.7.10
+  timezone: ^0.9.2
+  shamsi_date: ^1.0.2
+  flutter_local_notifications: ^16.3.0
+  share_plus: ^7.1.0
+  shared_preferences: ^2.2.2
+  intl: ^0.19.0
+  workmanager: ^0.5.2
+
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner:
+  flutter_gen_runner:
+
+flutter_gen:
+  integrations:
+    flutter_svg: true
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
+    - assets/icons/
+  fonts:
+    - family: Iranyekan
+      fonts:
+        - asset: assets/fonts/Iranyekan-thin.ttf
+          weight: 100
+        - asset: assets/fonts/Iranyekan-light.ttf
+          weight: 300
+        - asset: assets/fonts/Iranyekan.ttf
+          weight: 400
+        - asset: assets/fonts/Iranyekan-medium.ttf
+          weight: 500
+        - asset: assets/fonts/Iranyekan-bold.ttf
+          weight: 600
+        - asset: assets/fonts/Iranyekan-extrabold.ttf
+          weight: 800
+        - asset: assets/fonts/Iranyekan-black.ttf
+          weight: 900
